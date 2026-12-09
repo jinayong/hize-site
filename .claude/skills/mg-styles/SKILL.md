@@ -67,7 +67,7 @@ python3 -m http.server 8000   # 미리보기: http://localhost:8000/harness/prev
 
 주의할 점:
 - **글꼴 파일이 없으면 렌더가 멈춘다.** `document.fonts.load()`가 실패해서 `__ready`가 켜지지 않고, 렌더러가 5분 동안 기다리다 시간 초과로 끝난다. 원본 데모를 그대로 돌릴 때는 `$LIB/assets/fonts/README.md`에 나온 글꼴을 그 경로에 넣는다. OFL 글꼴은 npm의 `@fontsource/<이름>`이나 `@expo-google-fonts/<이름>`에서 받을 수 있다.
-- **GPU가 없는 리눅스(클라우드 세션)는 SwiftShader 소프트웨어 WebGL로 렌더해서 느리다.** 반복 확인은 `--stills`와 `--scale 0.5`로 하고, 전체 렌더는 마지막에 한 번만 한다.
+- **GPU가 없는 리눅스(클라우드 세션)는 SwiftShader 소프트웨어 WebGL로 렌더해서 느리다.** `09-bauhaus` 10초 1080p 한 편에 약 30분이 걸렸다. 반복 확인은 `--stills`와 `--scale 0.5`로 하고, 전체 렌더는 마지막에 한 번만 한다.
 
 ## 6. 검토와 전달
 
